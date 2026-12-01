@@ -2,7 +2,7 @@
 set -euo pipefail
 
 nginx_version="1.31.10"
-openssl_version="4.1.0"
+openssl_version="4.1.1"
 zlib_version="1.4"
 pcre2_version="10.49"
 geoip2_version="3.4"
