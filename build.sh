@@ -7,7 +7,7 @@ zlib_version="1.4"
 pcre2_version="10.49"
 geoip2_version="3.4"
 brotli_commit="53e0fb55f250f48fe80c0ddbf6c0f7103cdbaae1"
-headers_more_commit="e30b10e0bb1cfb042d76ba3a865410ff95d65660"
+headers_more_commit="c2a794f92bdc0130c9fe8671f67e8897b9bd3189"
 zstd_commit="4a0019c89b18ed7a6d27967aab9c3a26f566788b"
 
 user=nginx
