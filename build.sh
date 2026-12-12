@@ -8,7 +8,7 @@ pcre2_version="10.49"
 geoip2_version="3.4"
 brotli_commit="53e0fb55f250f48fe80c0ddbf6c0f7103cdbaae1"
 headers_more_commit="c2a794f92bdc0130c9fe8671f67e8897b9bd3189"
-zstd_commit="4a0019c89b18ed7a6d27967aab9c3a26f566788b"
+zstd_commit="bc6b56171b75dc79d1dacf553aafc7df3c542cfc"
 
 user=nginx
 group=nginx
