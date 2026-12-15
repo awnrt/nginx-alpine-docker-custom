@@ -4,7 +4,7 @@ set -euo pipefail
 nginx_version="1.31.11"
 openssl_version="4.1.1"
 zlib_version="1.4"
-pcre2_version="10.49"
+pcre2_version="10.50"
 geoip2_version="3.4"
 brotli_commit="53e0fb55f250f48fe80c0ddbf6c0f7103cdbaae1"
 headers_more_commit="c2a794f92bdc0130c9fe8671f67e8897b9bd3189"
